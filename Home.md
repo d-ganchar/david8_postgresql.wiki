@@ -32,3 +32,5 @@ query = (
 print(query.get_sql())
 # SELECT concat(col1 || '1' || col2 || '0.5' || 'static_value') AS alias FROM table_name
 ```
+
+For other examples see [test_functions_str.py](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_functions_str.py)
