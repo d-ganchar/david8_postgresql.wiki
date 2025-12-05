@@ -1,3 +1,9 @@
+To install:
+
+```bash
+$ pip install david8-postgresql
+```
+
 To init PostgreSQL query builder:
 
 ```python
