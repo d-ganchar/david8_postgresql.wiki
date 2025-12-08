@@ -43,7 +43,7 @@ For other examples see [test_functions_str.py](https://github.com/d-ganchar/davi
 
 ### JSON Functions
 
-[functions_json.py](https://github.com/d-ganchar/david8_postgresql/blob/main/david8_postgresql/functions_json.py) module implements functions for `json` processing. example:
+[functions_json.py](https://github.com/d-ganchar/david8_postgresql/blob/main/david8_postgresql/functions_json.py#L79) module implements functions for `json` processing. example:
 
 ```python
 from david8_postgresql import get_qb
