@@ -81,4 +81,5 @@ see [test_functions_json.py](https://github.com/d-ganchar/david8_postgresql/blob
 
 ### etc
 
-[Row-level locking](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_select_with_lock.py)
+- [Row-level locking](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_select_with_lock.py)
+- [Issues](https://github.com/d-ganchar/david8_postgresql/issues) / [Milestones](https://github.com/d-ganchar/david8_postgresql/milestones)
