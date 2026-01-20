@@ -22,5 +22,6 @@ qb = get_qb()
 
 ### etc
 
-- [Row-level locking](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_select_with_lock.py)
+- [Row-level locking](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_select_with_lock.py) tests
+- [Update](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_update.py) tests
 - [Issues](https://github.com/d-ganchar/david8_postgresql/issues) / [Milestones](https://github.com/d-ganchar/david8_postgresql/milestones)
