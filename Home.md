@@ -21,7 +21,7 @@ query = (
             'events',
             qb.select(
                 'system_name',
-                extract_field('provider_id').as_('provider_id'),
+                extract_field('provider_id', 'id').as_('provider_id'),
                 'day'
             )
             .from_table('legacy_events')
@@ -49,7 +49,7 @@ query = (
 print(query.get_sql())
 # WITH events AS (
 #     SELECT system_name,
-#            provider_id-> AS provider_id,
+#            provider_id->'id' AS provider_id,
 #            day
 #       FROM legacy_events
 #      WHERE version != %(p1)s
