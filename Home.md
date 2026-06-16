@@ -80,7 +80,7 @@ print(query.get_parameters())  # {'p1': 'v1'}
 | `json` processing |  [test_functions_json.py](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_functions_json.py) | [functions_json.py](https://github.com/d-ganchar/david8_postgresql/blob/main/david8_postgresql/functions_json.py#L79) |
 | `array` processing |  [test_functions_array.py](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_functions_array.py) | [functions_array.py](https://github.com/d-ganchar/david8_postgresql/blob/main/david8_postgresql/functions_array.py) |
 
-### etc
+### Links
 
 - [Row-level locking](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_select_with_lock.py) tests
 - [Update](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_update.py) tests
