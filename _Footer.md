@@ -1,5 +1,5 @@
 [![Coverage Status](https://img.shields.io/coveralls/d-ganchar/david8_postgresql/badge.svg?branch=master&logo=google-analytics)](https://coveralls.io/github/d-ganchar/david8_postgresql?branch=master)
 [![PyPi](https://img.shields.io/pypi/v/david8_postgresql.svg?logo=pypi&logoColor=FFE200)](https://pypi.org/project/david8_postgresql/)
 [![Python versions](https://img.shields.io/pypi/pyversions/david8_postgresql.svg?logo=python&logoColor=81B441)](https://github.com/d-ganchar/david8_postgresql/blob/main/pyproject.toml)
-[![Downloads](https://img.shields.io/badge/4k+-downloads-blue)](https://clickpy.clickhouse.com/dashboard/david8-postgresql)
+[![Downloads](https://img.shields.io/badge/Downloads-yellow)](https://clickpy.clickhouse.com/dashboard/david8-postgresql)
 [![Code size](https://img.shields.io/github/languages/code-size/d-ganchar/david8_postgresql.svg?logo=Dropbox&logoColor=ACD2F6)](https://github.com/d-ganchar/david8_postgresql/tree/master/david8_postgresql)
