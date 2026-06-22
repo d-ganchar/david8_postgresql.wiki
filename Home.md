@@ -86,4 +86,3 @@ print(query.get_parameters())  # {'p1': 'v1'}
 - [Update](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_update.py) tests
 - [Issues](https://github.com/d-ganchar/david8_postgresql/issues) / [Milestones](https://github.com/d-ganchar/david8_postgresql/milestones) / [Releases](https://github.com/d-ganchar/david8_postgresql/releases)
 - [david8](https://github.com/d-ganchar/david8/wiki) Wiki
-- [Common PostgreSQL / DuckDB functions](https://github.com/d-ganchar/david8/wiki/DQL#common-postgresql--duckdb-functions)
