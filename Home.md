@@ -6,6 +6,8 @@ $ pip install david8-postgresql
 
 :bulb: [See](https://github.com/d-ganchar/david8/wiki/Quick-Start) how to enable logging and format SQL
 
+:bulb: Use the [breaking change](https://github.com/d-ganchar/david8_postgresql/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22breaking%20change%22) label to track backward-incompatible changes across future [releases](https://github.com/d-ganchar/david8_postgresql/releases)
+
 ### Query example
 
 ```python
@@ -84,7 +86,6 @@ print(query.get_parameters())  # {'p1': 'v1'}
 
 ### Links
 
-- [Row-level locking](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_select_with_lock.py) tests
-- [Update](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_update.py) tests
-- [Issues](https://github.com/d-ganchar/david8_postgresql/issues) / [Milestones](https://github.com/d-ganchar/david8_postgresql/milestones) / [Releases](https://github.com/d-ganchar/david8_postgresql/releases)
+- [DML](https://github.com/d-ganchar/david8_postgresql/wiki/DML)
+- [Issues](https://github.com/d-ganchar/david8_postgresql/issues) / [Milestones](https://github.com/d-ganchar/david8_postgresql/milestones)
 - [david8](https://github.com/d-ganchar/david8/wiki) Wiki
