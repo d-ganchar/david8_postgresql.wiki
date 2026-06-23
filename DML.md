@@ -22,4 +22,4 @@ qb.select('*').from_table('users').limit(1).for_update()
 # SELECT * FROM users LIMIT 1 FOR UPDATE
 ```
 
-see [test_select_with_lock](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_select_with_lock.py) tests
+see [test_select_with_lock](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_select_with_lock.py)
