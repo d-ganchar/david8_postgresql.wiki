@@ -1,16 +1,6 @@
-### UPDATE RETURNING
+### UPDATE
 
-```python
-(
-   qb
-   .update()
-   ...
-   .returning('id', 'name')
-).get_sql()
-# UPDATE ... RETURNING id, name
-```
-
-### UPDATE FROM
+`UPDATE FROM`
 
 ```python
 (
@@ -23,6 +13,18 @@
 ).get_sql()
 # UPDATE users AS u SET age = %(p1)s FROM data AS d WHERE u.ud = d.id
 # {'p1': 27}
+```
+
+`RETURNING`
+
+```python
+(
+   qb
+   .update()
+   ...
+   .returning('id', 'name')
+).get_sql()
+# UPDATE ... RETURNING id, name
 ```
 
 ### ON CONFLICT
