@@ -1,19 +1,14 @@
-### RETURNING
+### UPDATE RETURNING
 
 ```python
 (
    qb
    .update()
-   .table('movie')
-   .set_('name', 'aliens')
-   .where(eq('movie', ''))
+   ...
    .returning('id', 'name')
 ).get_sql()
-# UPDATE movie SET name = %(p1)s WHERE movie = %(p2)s RETURNING id, name
-# {'p1': 'aliens', 'p2': ''}
+# UPDATE ... RETURNING id, name
 ```
-
-see [test_update](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_update.py)
 
 ### UPDATE FROM
 
