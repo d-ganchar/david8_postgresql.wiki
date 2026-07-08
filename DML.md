@@ -32,7 +32,7 @@ see [test_update](https://github.com/d-ganchar/david8_postgresql/blob/main/tests
 
 ### ON CONFLICT
 
-:bulb: see [insert()](https://github.com/d-ganchar/david8/wiki/DML#insert)
+:bulb: see [insert()](https://github.com/d-ganchar/david8/wiki/DML#insert) and [test_insert.py](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_insert.py)
 
 ```python
 from david8.predicates import eq_c
