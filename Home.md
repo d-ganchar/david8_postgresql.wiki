@@ -103,6 +103,6 @@ print(query.get_parameters())  # {'p1': 'v1'}
 ├── functions_json.py   # Deprecated since 0.6.0b1, will be removed in 0.1.0. Use functions.py
 ├── functions_str.py    # Deprecated since 0.6.0b1, will be removed in 0.1.0. Use functions.py
 # public API
-├── functions.py        # since 0.6.0b1, postgres functions: array_remove(), extract_field()...
+├── functions.py        # since 0.7.0b1, postgres functions: array_remove(), extract_field()...
 └── protocols
 ```
