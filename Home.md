@@ -82,6 +82,14 @@ print(query.get_sql())
 print(query.get_parameters())  # {'p1': 'v1'}
 ```
 
+### Functions
+
+| Description   |      Examples / Tests      |  module |
+|----------|:-------------:|------:|
+| `strings` processing |  [test_functions_str.py](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_functions_str.py) | [functions_str.py](https://github.com/d-ganchar/david8_postgresql/blob/main/david8_postgresql/functions_str.py) |
+| `json` processing |  [test_functions_json.py](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_functions_json.py) | [functions_json.py](https://github.com/d-ganchar/david8_postgresql/blob/main/david8_postgresql/functions_json.py#L79) |
+| `array` processing |  [test_functions_array.py](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_functions_array.py) | [functions_array.py](https://github.com/d-ganchar/david8_postgresql/blob/main/david8_postgresql/functions_array.py) |
+
 ### Links
 
 - [DML](https://github.com/d-ganchar/david8_postgresql/wiki/DML)
