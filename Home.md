@@ -84,24 +84,19 @@ print(query.get_parameters())  # {'p1': 'v1'}
 
 ### Functions
 
-| Description   |      Examples / Tests      |  module |
-|----------|:-------------:|------:|
-| `strings` processing |  [test_functions_str.py](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_functions_str.py) | [functions_str.py](https://github.com/d-ganchar/david8_postgresql/blob/main/david8_postgresql/functions_str.py) |
-| `json` processing |  [test_functions_json.py](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_functions_json.py) | [functions_json.py](https://github.com/d-ganchar/david8_postgresql/blob/main/david8_postgresql/functions_json.py#L79) |
-| `array` processing |  [test_functions_array.py](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_functions_array.py) | [functions_array.py](https://github.com/d-ganchar/david8_postgresql/blob/main/david8_postgresql/functions_array.py) |
+See [functions](https://github.com/d-ganchar/david8_postgresql/blob/main/david8_postgresql/functions.py) and [test_functions](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_functions.py)
 
 ### Links
 
 - [DML](https://github.com/d-ganchar/david8_postgresql/wiki/DML)
 - [Issues](https://github.com/d-ganchar/david8_postgresql/issues) / [Milestones](https://github.com/d-ganchar/david8_postgresql/milestones)
-- [david8](https://github.com/d-ganchar/david8/wiki) Wiki
 
 ### Package Structure
 ```bash
 ├── core                # core extension
-├── functions_array.py  # Deprecated since 0.6.0b1, will be removed in 0.1.0. Use functions.py
-├── functions_json.py   # Deprecated since 0.6.0b1, will be removed in 0.1.0. Use functions.py
-├── functions_str.py    # Deprecated since 0.6.0b1, will be removed in 0.1.0. Use functions.py
+├── functions_array.py  # Deprecated since 0.7.0b1, will be removed in 0.1.0. Use functions.py
+├── functions_json.py   # Deprecated since 0.7.0b1, will be removed in 0.1.0. Use functions.py
+├── functions_str.py    # Deprecated since 0.7.0b1, will be removed in 0.1.0. Use functions.py
 # public API
 ├── functions.py        # since 0.7.0b1, postgres functions: array_remove(), extract_field()...
 └── protocols
