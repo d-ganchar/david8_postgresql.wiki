@@ -22,7 +22,7 @@ from david8.expressions import col, desc as d
 from david8.joins import left
 from david8.functions import count
 from david8_postgresql import get_qb
-from david8_postgresql.functions_json import extract_field
+from david8_postgresql.functions import extract_field
 
 qb = get_qb()
 query = (
