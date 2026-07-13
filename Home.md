@@ -72,7 +72,9 @@ See [docs](https://d-ganchar.github.io/david8/)
 
 ### Links
 
+- [Tests](https://github.com/d-ganchar/david8_postgresql/tree/main/tests)
 - [Milestones](https://github.com/d-ganchar/david8_postgresql/milestones)
+- [david8](https://github.com/d-ganchar/david8/wiki) Wiki
 
 ### Package Structure
 ```bash
