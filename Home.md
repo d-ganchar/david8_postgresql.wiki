@@ -1,17 +1,3 @@
-### Install and Initialization
-
-```bash
-$ pip install david8-postgresql
-```
-
-```python
-from david8_postgresql import get_qb
-
-qb = get_qb()
-```
-
-:bulb: [See](https://github.com/d-ganchar/david8/wiki/Quick-Start) **core API** and how to enable logging and format SQL
-
 :bulb: Use the [breaking change](https://github.com/d-ganchar/david8_postgresql/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22breaking%20change%22) label to track backward-incompatible changes across future [releases](https://github.com/d-ganchar/david8_postgresql/releases)
 
 ### Query example
@@ -82,41 +68,11 @@ print(query.get_sql())
 print(query.get_parameters())  # {'p1': 'v1'}
 ```
 
-### Functions
-
-:bulb: See [functions](https://github.com/d-ganchar/david8_postgresql/blob/main/david8_postgresql/functions.py) and [test_functions](https://github.com/d-ganchar/david8_postgresql/blob/main/tests/test_functions.py)
-
-Examples:
-
-```python
-qb.select(concat('col1', 1, 'col2', 0.5, concat(v('static'), p(2))).as_('new_field'))
-# SELECT concat(col1 || '1' || col2 || '0.5' || concat('static' || %(p1)s)) AS new_field
-# {'p1': 2}
-
-qb.select(extract_field('meta', 'version', 'name'))
-# SELECT meta->'version'->'name'
-
-qb.select(has_key('meta', 'version'))
-# SELECT meta?'version'
-
-qb.select(jsonb_set('meta', ['version', 'major'], 22))
-# SELECT jsonb_set(meta, '{version,major}', '22'::jsonb)
-
-qb.select(unnest('column1', 'column2', 'column3'))
-# SELECT unnest(column1, column2, column3)
-
-qb.select(array_remove('column1', 1))
-# SELECT array_remove(column1, 1))
-
-qb.select(array_replace('column1', 'Legacy', 'Fixed'))
-# SELECT array_replace(column1, 'Legacy', 'Fixed'
-...
-```
+See [docs](https://d-ganchar.github.io/david8/)
 
 ### Links
 
-- [DML](https://github.com/d-ganchar/david8_postgresql/wiki/DML)
-- [Issues](https://github.com/d-ganchar/david8_postgresql/issues) / [Milestones](https://github.com/d-ganchar/david8_postgresql/milestones)
+- [Milestones](https://github.com/d-ganchar/david8_postgresql/milestones)
 
 ### Package Structure
 ```bash
