@@ -4,7 +4,7 @@
 
 ```python
 from david8.predicates import ne, ne_c
-from david8.expressions import col, desc as d
+from david8.expressions import col as c, desc as d
 from david8.joins import left
 from david8.functions import count
 from david8_postgresql import get_qb
@@ -31,9 +31,9 @@ query = (
         )
     )
     .select(
-        col('n.real_name').as_('name'),
-        col('e.provider_id').as_('provider_id'),
-        col('e.day').as_('day'),
+        c('n.real_name').as_('name'),
+        c('e.provider_id').as_('provider_id'),
+        c('e.day').as_('day'),
         count('*').as_('events_count')
     )
     .from_table('events', 'e')
